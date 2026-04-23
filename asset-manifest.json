@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/vendas_rapida/static/css/main.9932faf7.css",
+    "main.js": "/vendas_rapida/static/js/main.e57257d4.js",
+    "static/js/453.12c601f4.chunk.js": "/vendas_rapida/static/js/453.12c601f4.chunk.js",
+    "static/media/mitsubishi.jpg": "/vendas_rapida/static/media/mitsubishi.24644eee97fb23487658.jpg",
+    "index.html": "/vendas_rapida/index.html",
+    "main.9932faf7.css.map": "/vendas_rapida/static/css/main.9932faf7.css.map",
+    "main.e57257d4.js.map": "/vendas_rapida/static/js/main.e57257d4.js.map",
+    "453.12c601f4.chunk.js.map": "/vendas_rapida/static/js/453.12c601f4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9932faf7.css",
+    "static/js/main.e57257d4.js"
+  ]
+}
